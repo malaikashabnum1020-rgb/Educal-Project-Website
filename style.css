@@ -1,0 +1,453 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    width: 100%;
+    height: auto;
+    background-color: rgb(243, 238, 238);
+    overflow-x: hidden;
+}
+.navbar-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap:wrap ;
+   background-color:rgb(241, 238, 245) ;
+   padding: 20px;
+
+}
+
+.navbar-img img{
+width: 150px;
+        }
+   
+ul{
+    display:flex;
+    list-style: none;
+    gap: 20px;
+    
+}
+ul li a{
+    text-decoration: none;
+    font-size: 25px;
+    color: rgb(12, 11, 9);
+
+    /* gap: 40px; */
+}
+.navbar-logo{
+    display:flex ;
+    align-items: center;
+    gap: 20px;
+
+}
+.navbar-logo img{
+    width: 50px;
+}
+.hero-section{
+    width:100%;
+    padding:0px 20px 0px 40px ;
+    height: auto;
+    background-color: rgb(175, 235, 250);
+    display: flex;
+    align-items:center;
+    justify-content:space-evenly ;
+ 
+    
+}
+.hero-text{
+      padding: 10px;
+    /* padding: 20px 20px; */
+    width: 50%;
+    /* background-color:rgb(233, 161, 161); */
+}
+.hero-img{
+
+        width: 30%;
+    /* background-color:rgb(132, 202, 100); */
+}
+.hero-img img{
+        width: 100%;
+        /* background-color:rgb(41, 40, 40); */
+
+}
+.hero-text h1{
+    font-size: 50px;
+    line-height: 60px;
+}
+.hero-text p{
+padding:10px;
+    font-size: 20px;
+}
+input{
+    padding: 20px;
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+
+}
+.about-section{
+    width: 100%;
+    height:auto;
+    background-color:rgb(248, 243, 243);
+    padding: 60px;
+}
+.about-section h1{
+    padding:20px ;
+    text-align: center;
+    font-size: 45px;
+}
+.about-section .p{
+    padding:10px ;
+    text-align: center;
+    font-size: 20px;
+}
+.about-section-card{
+  padding-top: 20px;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    flex-wrap:wrap;
+    gap: 20px;
+
+}
+.about-section-card .card {
+    width: 270px;
+    height: 250px;
+    background-color: rgb(3, 3, 82);
+    text-align: center;
+    padding: 30px;
+    border-radius:16px ;
+    color: antiquewhite;
+    padding: 20px;
+    
+}
+
+.card .p{
+    font-size:50px ;
+}
+.card h3{
+    font-size:30px ;
+}
+.card p{
+    font-size:20px ;
+}
+
+/* <!-- skill-section start--> */
+.skill-section{
+    width:100%;
+    height: auto;
+    /* background-color: rgb(207, 183, 230); */
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    /* flex-wrap: wrap; */
+    padding:30px ;
+
+}
+.skill-img{
+    width:38% ;
+    /* background-color:rgb(9, 177, 17) ; */
+
+}
+.skill-text{
+    width:48% ;
+    /* background-color:rgb(39, 26, 228) ; */
+    color: rgb(71, 69, 69);
+}
+.skill-img img{
+    width:100% ;
+    /* background-color:rgb(222, 135, 183) ; */
+    border-radius: 20px;
+
+}
+.skill-text h1{
+    font-size: 41px;
+padding: 20px;
+    color: rgb(3, 3, 3);
+
+
+}
+.skill-section button{
+padding: 15PX 30PX;
+border-radius: 15px;
+border: none;
+background-color: rgb(11, 192, 41);
+font-size: 20px;
+color: white;
+
+}
+.skill-section button:hover{
+    background-color: rgb(11, 231, 11);
+}
+/* <!-- skill-section endt --> */
+
+/* computer-section start */
+
+.computer-section{
+    background-color: rgb(226, 224, 222);
+    width: 100%;
+    height: auto;
+    padding: 60px;
+}
+.computer-section h1{
+    text-align: left;
+    font-size: 50px;
+    line-height: 57px;
+}
+.computer-section-p{
+    text-align: left;
+    font-size: 20px;
+    padding: 20px;
+   
+}
+.computer-section .computer-section-card {
+    background-color: rgb(74, 202, 10);
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  
+}
+.computer-section-card img{
+    width: 100%;
+    border-radius: 10px;
+    /* background-color: rgb(130, 130, 224); */
+    
+}
+.computer-section-card .cards {
+    background-color: rgb(240, 243, 248);
+      /* border-radius: 15px;
+} */}
+.computer-section-card .cards .cards-1{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+
+}
+.computer-section-card .cards .cards-2{
+  
+    padding: 5px;
+
+}
+.computer-section-card .cards .cards-3{
+  
+    padding: 5px;
+
+}
+
+.computer-section-card .cards .cards-4{
+   display: flex;
+    justify-content: space-between;
+    padding: 5px;
+
+
+}
+
+
+
+.project-section{
+    width: 100%;
+    height: auto;
+background-color: rgb(216, 215, 215);
+    padding: 60px;
+}
+.project-section h1{
+font-weight: 300;
+    padding: 10px;
+    font-size: 50px;
+    text-align: center;
+
+}
+.project-section p{
+
+    padding: 20px;
+    font-size: 15px;
+    text-align: center;
+}
+.project-section-section{
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+padding: 20px;
+
+
+}
+
+.project-section-section-img {
+width: 48%;
+/* background-color:black ; */
+border-radius: 15px;
+
+
+}
+.project-section-section-img img{
+    width:100%;
+    border-radius: 15px;
+}
+
+.project-section-section-text{
+    width: 48%;
+/* background-color:black ; */
+border-radius: 15px;
+
+}
+.project-section-section-text img{
+    width: 100%;
+    border-radius: 15px;}
+/* .img{
+    width: 100%;
+} */
+
+.work-section{
+    /* background-color: blueviolet; */
+    padding: 60px;
+    width: 100%;
+    height: auto;
+}
+
+.work-section .h1{
+    text-align: center;
+    font-size: 50px;padding: 20px;
+    
+}
+
+.work-section .p{
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+    
+}
+.work-section-section{
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+flex-wrap: wrap;
+padding: 40px;
+
+}
+.work-section-section-card{
+    /* align-items: center; */
+}
+.work-section-section-card h2{
+    font-size: 49px;
+    text-align: center;
+}
+
+
+/* copy-section-start */
+.copy-section{
+    background-color: aquamarine;
+    width: 100%;
+    height: auto;
+    padding: 60px;
+}
+.copy-section h1{
+    background-color: rgb(127, 95, 240);
+    font-size: 40px;
+ line-height: 50px;
+    padding: 20px;
+    text-align: center;
+}
+.copy-section p{
+    background-color: rgb(44, 201, 13);
+    font-size: 20px;
+
+    padding: 20px;
+    text-align: center;
+}
+/* button-section */
+.button-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(106, 7, 136);
+       /* background: linear-gradient(to right, rgb(35, 78, 240), rgb(255, 117,)); */
+    padding: 40px;
+    color: white;
+    border-radius: 15px;
+    margin: 10px;
+}
+    .button-section-button .click, .btn{
+        padding: 15px 30px;
+        border-radius: 12px;
+        border: 2px solid white;
+        font-size: 20px;
+        background-color: rgba(216, 112, 147, 0.027);
+        color: white;
+        margin: 10px;
+       
+    
+     
+        
+    }
+    .button-section-button .click{
+        background-color: aliceblue;
+        color: rgb(15, 38, 168);
+    }
+    .button-section-button .btn:hover{
+        background-color: white;
+        color: blue;
+    }
+     .button-section-button .click:hover{
+        background-color: rgb(243, 122, 23);
+        color: rgb(238, 238, 247);
+    }
+     .button-section p{
+        padding: 20px;
+        font-size: 30px;
+     }
+
+
+     .footer-section{
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 60px;
+     }
+     .footer-section h4{
+        /* align-items: center; */
+
+     }
+ li{
+        list-style:none;
+     }
+      li a{
+        text-decoration: none;
+        color: rgb(14, 13, 12);
+        font-size: 20px;
+      }
+
+     .footer-section img{
+        width: 100px;
+     }
+     .footer-section .fb{
+        /* width: 40px; */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 10px;
+     }
+ .footer-section .fb img{
+    width: 40px;
+ }
+
+
+ /* .footer-end */
+
+ .footer-end{
+    padding: 40px;
+    text-align: center;
+    font-size: 20px;
+ }
