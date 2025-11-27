@@ -205,27 +205,22 @@ color: white;
     padding: 20px;
    
 }
-.computer-section .computer-section-card {
-    background-color: rgb(74, 202, 10);
-    width: 350px;
-    height: auto;
-    border-radius: 10px;
+.computer-section-card{
+    width:300px ;
+    background-color: rgb(245, 252, 252);
+    border-radius: 15px;
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content:space-evenly ;
     flex-wrap: wrap;
-  
 }
-.computer-section-card img{
-    width: 100%;
-    border-radius: 10px;
-    /* background-color: rgb(130, 130, 224); */
-    
+.computer-section-card .cards img{
+    width:100% ;
+    height:auto ;
+    border-radius: 15px;
+    background-color: blue;
 }
-.computer-section-card .cards {
-    background-color: rgb(240, 243, 248);
-      /* border-radius: 15px;
-} */}
+
 .computer-section-card .cards .cards-1{
     display: flex;
     justify-content: space-between;
@@ -249,14 +244,14 @@ color: white;
     padding: 5px;
 
 
-}
+} 
 
-
+/* computer-section-end */
 
 .project-section{
     width: 100%;
     height: auto;
-background-color: rgb(216, 215, 215);
+background-color: rgb(218, 213, 213);
     padding: 60px;
 }
 .project-section h1{
@@ -345,24 +340,43 @@ padding: 40px;
 
 /* copy-section-start */
 .copy-section{
-    background-color: aquamarine;
+    background-color:white;
     width: 100%;
     height: auto;
     padding: 60px;
 }
-.copy-section h1{
+.copy-section .h1{
     background-color: rgb(127, 95, 240);
     font-size: 40px;
  line-height: 50px;
     padding: 20px;
     text-align: center;
 }
-.copy-section p{
+.copy-section .p{
     background-color: rgb(44, 201, 13);
     font-size: 20px;
 
     padding: 20px;
     text-align: center;
+}
+.copy-section-card{
+    background-color: rgb(206, 90, 23);
+    border-radius: 15px;
+    width: 300px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  
+}
+.cards-cards-img img{
+width: 100%;
+border-radius: 15px;
+}
+.cards-cards-text{
+padding: 10px;
+border-radius: 15px;
 }
 /* button-section */
 .button-section{
@@ -426,6 +440,7 @@ padding: 40px;
         text-decoration: none;
         color: rgb(14, 13, 12);
         font-size: 20px;
+        
       }
 
      .footer-section img{
